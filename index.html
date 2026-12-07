@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faz-Tudo • o bot que faz de tudo no seu servidor</title>
+<meta name="description" content="Loja com Pix, tickets, moderação, canal-armadilha contra self-bots, convites, economia, jogos e um painel para configurar tudo.">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./"><img src="logo.svg" alt=""><span id="nome-bot">Faz-Tudo</span></a>
+  <nav>
+    <a class="link" href="#recursos">Recursos</a>
+    <a class="link" href="#comandos">Comandos</a>
+    <a class="botao botao--claro" href="#" data-painel id="entrar">Abrir o painel</a>
+  </nav>
+</header>
+
+<main>
+  <section class="heroi">
+    <div>
+      <h1>Um bot só para <span class="ondinha">tudo</span> que o seu servidor precisa.</h1>
+      <p class="sub">Loja com Pix, tickets, moderação, armadilha contra self-bots, convites, economia e jogos. E um painel para configurar sem decorar comando.</p>
+      <div class="acoes">
+        <a class="botao botao--discord" href="#" data-convite>Adicionar ao Discord</a>
+        <a class="botao botao--linha" href="#" data-painel>Abrir o painel</a>
+      </div>
+      <div class="numeros"><div><b id="n-servidores">–</b>servidores</div><div><b id="n-usuarios">–</b>pessoas</div><div><b>60+</b>comandos</div></div>
+    </div>
+
+    <div class="janela" aria-label="Exemplo do bot no Discord">
+      <div class="janela__barra"><span class="pontos"><i></i><i></i><i></i></span><span class="hash">#</span>boas-vindas</div>
+      <div class="janela__corpo dc">
+        <div class="dc-msg chega">
+          <img class="dc-av" src="logo.svg" alt="">
+          <div class="dc-cab"><span class="dc-nome">Faz-Tudo</span><span class="dc-app">APP</span><span class="dc-hora">Hoje às 14:02</span></div>
+          <div>
+            <div class="dc-conteudo"><span class="mencao">@luna_star</span></div>
+            <div class="dc-embed" style="border-left-color:#2ECC71">
+              <div class="dc-titulo">👋 Bem-vindo(a) ao Reino dos Gamers!</div>
+              <div class="dc-desc">Que bom ter você aqui, <span class="mencao">@luna_star</span>! Você é o membro <b>#1.337</b>.
+Convidado(a) por <span class="mencao">@frank</span>, que agora tem <b>12</b> convites.</div>
+              <img class="dc-imagem" src="exemplo-boasvindas.webp" alt="Cartão de boas-vindas com o avatar e o nome do membro">
+            </div>
+            <div class="dc-botoes"><span class="dc-botao verde">🎫 Abrir ticket</span><span class="dc-botao">🛒 Ver loja</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="recursos">
+    <h2>Tudo num lugar só, configurado pelo site.</h2>
+    <div class="recursos">
+      <div class="recurso largo destaque"><div class="icone">🪤</div><h3>Canal-armadilha</h3><p>Crie canais que ninguém deve usar. Contas automatizadas mandam spam em todo canal e caem na armadilha: o bot apaga tudo e bane, expulsa ou silencia na hora.</p></div>
+      <div class="recurso largo"><div class="icone">🛒</div><h3>Loja com Pix</h3><p>Vitrine com estoque, QR Code e Pix copia e cola. A equipe aprova e o produto chega sozinho na DM do cliente.</p></div>
+      <div class="recurso"><div class="icone">👋</div><h3>Boas-vindas com cartão</h3><p>Texto, embed e uma imagem com o avatar do membro, no fundo que você escolher.</p></div>
+      <div class="recurso"><div class="icone">📨</div><h3>Convites</h3><p>Saiba quem convidou quem, dê moedas e cargos por número de convites.</p></div>
+      <div class="recurso"><div class="icone">🛠️</div><h3>Criador de embed</h3><p>Monte com prévia ao vivo e envie com o nome e a foto que quiser.</p></div>
+      <div class="recurso"><div class="icone">🛡️</div><h3>Moderação</h3><p>Ban, castigo, avisos com punição automática e histórico completo no painel.</p></div>
+      <div class="recurso"><div class="icone">🖼️</div><h3>Banners com moedas</h3><p>Membros juntam moedas com daily e jogos e compram fundos para o perfil.</p></div>
+      <div class="recurso"><div class="icone">🎮</div><h3>Jogos</h3><p>Adivinhação em 7 temas, aventura infinita, desenho com emojis, quiz, forca e mais.</p></div>
+    </div>
+  </section>
+
+  <section class="secao" id="comandos">
+    <h2>Alguns comandos</h2>
+    <div class="comandos">
+      <code>/armadilha criar</code><code>/criar embed</code><code>/copiar emoji</code><code>/copiar figurinha</code><code>/criar emoji</code>
+      <code>/renomear user</code><code>/loja painel</code><code>/ticket painel</code><code>/formulario criar</code><code>/convites</code>
+      <code>/daily</code><code>/perfil</code><code>/banner loja</code><code>/adivinhar</code><code>/historia jogar</code><code>/desenho iniciar</code>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="chamada">
+      <h2>Comece em um minuto: adicione o bot e abra o painel.</h2>
+      <a class="botao" href="#" data-convite>Adicionar ao Discord</a>
+    </div>
+  </section>
+</main>
+<footer class="rodape">Faz-Tudo • feito com 💜</footer>
+<script src="config.js"></script>
+<script>
+const C = window.FAZTUDO || {};
+const convite = C.clientId ? `https://discord.com/oauth2/authorize?client_id=${encodeURIComponent(C.clientId)}&scope=bot+applications.commands&permissions=8` : null;
+document.querySelectorAll('[data-convite]').forEach(a => convite ? (a.href = convite) : a.remove());
+const painel = (C.painel || '').replace(/\/$/, '');
+document.querySelectorAll('[data-painel]').forEach(a => painel ? (a.href = painel + '/painel') : a.remove());
+if (C.nome) document.getElementById('nome-bot').textContent = C.nome;
+const f = n => new Intl.NumberFormat('pt-BR').format(n);
+const numeros = d => { document.getElementById('n-servidores').textContent = f(d.servidores); document.getElementById('n-usuarios').textContent = f(d.usuarios); };
+if (painel) fetch(painel + '/api/publico').then(r => r.json()).then(numeros).catch(() => numeros(C));
+else numeros(C);
+</script>
+</body>
+</html>
